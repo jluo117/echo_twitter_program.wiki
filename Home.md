@@ -1,0 +1,1 @@
+Welcome to the echo_twitter_program wiki! This program is created for Amazon Echo devices. The project was created in less than 32 hours at CitrusHack. Some of the challenges with this program was learning a new language. 
